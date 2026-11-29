@@ -1,0 +1,6 @@
+{
+  "name": "ZeroLua",
+  "description": "Modular Lua 5.1 and Luau source-code transformation, validation, and obfuscation framework with REST API and status portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
